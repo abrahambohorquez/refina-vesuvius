@@ -83,7 +83,7 @@ We grew one GrowPatch surface per development patch of PHerc1203 (219 patches, 2
 
 The REFINA row of Table 2 (54.93 %) is the label field. The exported mesh scores 53.68 % under the same rule; the 1.24-point gap comes from exporting to a tifxyz grid.
 
-REFINA leads by 21.51 points (12.09 block SE). It also leads on the points GrowPatch covers, by 13.39 points. Per patch, REFINA scores higher on 173 of 219 and GrowPatch on 46. Where GrowPatch grows over its whole patch the gap is small: on the 117 patches where it covers at least 95 % of the points, REFINA has 60.80 % and GrowPatch 55.91 %, and GrowPatch is higher on 46 of the 117.
+REFINA leads by 21.51 points (12.1 times its block SE of 1.78). With 512-voxel blocks, or allowing for correlation between neighbouring blocks, the SE is 1.9–2.3 points (9.5–11.2 times the SE). It also leads on the points GrowPatch covers, by 13.39 points. Per patch, REFINA scores higher on 173 of 219 and GrowPatch on 46. Where GrowPatch grows over its whole patch the gap is small: on the 117 patches where it covers at least 95 % of the points, REFINA has 60.80 % and GrowPatch 55.91 %, and GrowPatch is higher on 46 of the 117.
 
 The first run of the sealed verdict script crashed before printing any number: the scorer had no case for a patch whose GrowPatch surface has no candidate near its points. A one-line fix, written down with a timestamp (26 December 2026, 19:27:02 −05:00) before the rerun, scores such points as uncovered, the treatment the sealed rule gives a patch without a surface. On synthetic input the fixed scorer reproduces the original's output exactly wherever the original ran. The verdict above comes from the rerun.
 
