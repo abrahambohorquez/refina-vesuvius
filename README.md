@@ -89,6 +89,20 @@ The first run of the sealed verdict script crashed before printing any number: t
 
 REFINA's settings were chosen on these development patches; GrowPatch was not tuned. GrowPatch was confined to a window of m7 chunks around the development points, which, if anything, helps it. le2 rewards lying on the ATLAS winding, not on the ink. A GrowPatch run can jump to a neighbouring winding (Figure 4). Under this rule a jump costs coverage of the true winding, with no other penalty. 0 runs were deleted by the tool's own minimum-area check and count as no surface. Per-patch tables: `docs/h2h_growpatch/`.
 
+### The same comparison on PHerc1218 (development patches, descriptive)
+
+We ran the same comparison on the 207 development patches of PHerc1218 (2,491,333 ATLAS points, 109 spatial blocks). Seeding, GrowPatch parameters, the scoring rule and the bootstrap were those of the PHerc1203 run, unchanged. Our forecasts were written down before any GrowPatch surface existed (26 December 2026, 21:58:41 −05:00). This row is descriptive: no rule was sealed for it, and REFINA's settings and the base fit were made on these same development patches.
+
+| Surface | le2, all development points (%) | Points covered (%) | le2 on the points GrowPatch covers (%) |
+|---|---:|---:|---:|
+| REFINA, exported mesh | 54.77 | n/a | 55.67 |
+| GrowPatch, one seed per patch | 32.66 | 78.50 | 41.61 |
+| Difference (REFINA − GrowPatch) | +22.11 (block SE 1.91) | | +14.06 |
+
+The 94 patches where GrowPatch covers less than 95 % of the points hold 46 % of the points and account for 91 % of the gap. Counted by points, half of the gap (11.07 of 22.11) comes from points GrowPatch does not reach and half from points it does. On the 113 patches where it covers at least 95 % of the points (a subset chosen after the fact on GrowPatch's own coverage), REFINA has 58.63 % and GrowPatch 55.08 %, a gap of 3.55 points (block SE 1.74), and GrowPatch is higher on 43 of the 113. Over all patches GrowPatch is higher on 46 of 207.
+
+199 of 207 patches got a seed; the other 8 count as no surface. 4 seeded runs grew a surface with no candidate near their patch's points (1.47 % of the points) and count as no surface too. The minimum-area check deleted no surface; the 199 grown surfaces measure 6.5–7.5 cm² at the scan's 8.64 µm. GrowPatch ran with the PHerc1203 voxel size (9.362 µm) on this 8.64 µm scan, which affects the areas the tool reports (7.6–8.8 cm² as reported) and its minimum-area cut. Per-patch table: `docs/h2h_growpatch/per_patch_PHerc1218.csv`.
+
 
 ### Provenance of the compared surfaces
 
